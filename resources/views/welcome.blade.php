@@ -1,1 +1,1 @@
-<h1>Quiz System</h1>
+<h1 class="bg-red-400">Quiz System</h1>
